@@ -1,0 +1,294 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Free Online Word Counter - SmartTools Hub</title>
+<meta name="description" content="Count words and characters instantly with our free online Word Counter. Paste or type your text and get accurate live results.">
+<meta name="keywords" content="free word counter, online word counter, character counter, text counter, word count tool">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://seeratellahi122-coder.github.io/word-counter.html">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+header {
+    background: #172554;
+    color: white;
+    padding: 25px 15px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 8px;
+}
+
+header p {
+    margin: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.tool-box, .info-box {
+    background: white;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px #0001;
+}
+
+textarea {
+    width: 100%;
+    min-height: 220px;
+    padding: 15px;
+    font-size: 16px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+    resize: vertical;
+    font-family: Arial, sans-serif;
+}
+
+textarea:focus {
+    outline: 2px solid #93c5fd;
+    border-color: #2563eb;
+}
+
+.stats {
+    display: flex;
+    justify-content: space-around;
+    gap: 12px;
+    margin: 20px 0;
+    flex-wrap: wrap;
+}
+
+.stat {
+    background: #eff6ff;
+    padding: 18px;
+    border-radius: 8px;
+    text-align: center;
+    flex: 1;
+    min-width: 130px;
+}
+
+.stat p {
+    margin: 0;
+}
+
+.stat h2 {
+    color: #2563eb;
+    margin: 5px;
+    overflow-wrap: anywhere;
+}
+
+button {
+    background: #2563eb;
+    color: white;
+    border: 0;
+    padding: 12px 25px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.home {
+    display: inline-block;
+    margin-top: 20px;
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.home:hover {
+    text-decoration: underline;
+}
+
+.info-box h2 {
+    color: #172554;
+    margin-top: 0;
+}
+
+.info-box h3 {
+    color: #1e40af;
+}
+
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        margin: 15px auto;
+        padding: 12px;
+    }
+
+    .tool-box, .info-box {
+        padding: 18px;
+    }
+
+    .stat {
+        min-width: 110px;
+    }
+
+    button {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Free Online Word Counter</h1>
+    <p>Count words and characters instantly</p>
+</header>
+
+<main class="container">
+
+<section class="tool-box">
+    <h2>Word Counter Tool</h2>
+    <p>Enter or paste your text below to count words and characters automatically.</p>
+
+    <textarea id="textInput" placeholder="Start typing or paste your text here..." aria-label="Enter text to count words and characters"></textarea>
+
+    <div class="stats">
+        <div class="stat">
+            <p>Words</p>
+            <h2 id="wordCount" aria-live="polite">0</h2>
+        </div>
+
+        <div class="stat">
+            <p>Characters</p>
+            <h2 id="charCount" aria-live="polite">0</h2>
+        </div>
+    </div>
+
+    <button onclick="clearText()">Clear Text</button>
+
+    <br>
+    <a class="home" href="index.html">← Back to Home</a>
+</section>
+
+<section class="info-box">
+    <h2>About Word Counter</h2>
+    <p>
+        SmartTools Hub provides a free online Word Counter that helps
+        you count words and characters in your text. Simply type or
+        paste your content into the text box and see the results
+        instantly.
+    </p>
+    <p>
+        This tool can be useful for students, writers, bloggers,
+        professionals and anyone who needs to check the length of
+        written content.
+    </p>
+</section>
+
+<section class="info-box">
+    <h2>How to Use Word Counter</h2>
+    <ol>
+        <li>Open the Word Counter tool.</li>
+        <li>Type or paste your text into the text box.</li>
+        <li>See the word count and character count update automatically.</li>
+        <li>Click Clear Text to remove the text and start again.</li>
+    </ol>
+</section>
+
+<section class="info-box">
+    <h2>Frequently Asked Questions</h2>
+
+    <h3>1. Is this Word Counter free?</h3>
+    <p>Yes, you can use this online Word Counter for free.</p>
+
+    <h3>2. Does it count words automatically?</h3>
+    <p>Yes, the word count updates automatically as you type or paste text.</p>
+
+    <h3>3. What does character count mean?</h3>
+    <p>Character count includes letters, numbers, spaces and punctuation marks.</p>
+
+    <h3>4. Can I paste a long paragraph?</h3>
+    <p>Yes, you can paste your text into the text box to count its words and characters.</p>
+
+    <h3>5. Do I need to install anything?</h3>
+    <p>No, this tool works directly in your web browser.</p>
+</section>
+
+
+<section class="related-tools">
+<h2>Explore More Free Online Tools</h2>
+<p>SmartTools Hub offers other free browser-based tools for everyday tasks. Choose another tool below:</p>
+<ul>
+<li><a href="image-resizer.html">Image Resizer</a> — Resize images to your required dimensions and download the result.</li>
+<li><a href="pdf-merger.html">PDF Merger</a> — Combine multiple PDF documents into one downloadable file.</li>
+<li><a href="qr-generator.html">QR Code Generator</a> — Create QR codes from text or website links.</li>
+<li><a href="text-to-speech.html">Text to Speech</a> — Listen to written text using available browser voices.</li>
+<li><a href="ai-text-generator.html">AI Text Generator</a> — Draft paragraphs, essays, stories, emails and social posts with AI.</li>
+</ul>
+</section>
+</main>
+
+<footer>
+    <p>© 2026 SmartTools Hub. All Rights Reserved.</p>
+
+    <p><strong>Explore Other Free Tools:</strong></p>
+    <p>
+      <a href="image-resizer.html">Image Resizer</a> |
+      <a href="pdf-merger.html">PDF Merger</a> |
+      <a href="qr-generator.html">QR Code Generator</a> |
+      <a href="word-counter.html">Word Counter</a> |
+      <a href="text-to-speech.html">Text to Speech</a> |
+      <a href="ai-text-generator.html">AI Text Generator</a>
+    </p>
+    <p><a href="about.html">About Us</a> | <a href="contact.html">Contact Us</a> | <a href="privacy-policy.html">Privacy Policy</a> | <a href="terms.html">Terms &amp; Conditions</a> | <a href="disclaimer.html">Disclaimer</a></p>
+</footer>
+
+<script>
+const textInput = document.getElementById("textInput");
+const wordCount = document.getElementById("wordCount");
+const charCount = document.getElementById("charCount");
+
+textInput.addEventListener("input", function() {
+    const text = textInput.value;
+    const trimmedText = text.trim();
+
+    const words = trimmedText === ""
+        ? 0
+        : trimmedText.split(/\s+/).length;
+
+    wordCount.textContent = words;
+    charCount.textContent = text.length;
+});
+
+function clearText() {
+    textInput.value = "";
+    wordCount.textContent = "0";
+    charCount.textContent = "0";
+    textInput.focus();
+}
+</script>
+
+</body>
+</html>
