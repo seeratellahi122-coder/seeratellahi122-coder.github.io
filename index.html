@@ -1,0 +1,630 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>SmartTools Hub - Free Online Tools for Everyday Tasks</title>
+
+<meta name="description" content="Use free online tools at SmartTools Hub. Resize images, merge PDFs, generate QR codes, count words, convert text to speech and create AI text easily.">
+
+<meta name="keywords" content="free online tools, image resizer, PDF merger, QR code generator, word counter, text to speech, AI text generator">
+
+<meta name="robots" content="index, follow">
+
+<meta name="google-site-verification" content="CkPRd2n63SdiumAM5PlAKvdVpK8g9tmYwWgu2fjWhCQ">
+
+<link rel="canonical" href="https://seeratellahi122-coder.github.io/">
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #172033;
+  line-height: 1.7;
+}
+
+header {
+  background: #172554;
+  color: white;
+  padding: 20px 8%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+header h2 {
+  margin: 0;
+  color: #60a5fa;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 10px;
+}
+
+nav a:hover {
+  color: #60a5fa;
+}
+
+.hero {
+  text-align: center;
+  padding: 65px 15px;
+  background: white;
+}
+
+.hero h1 {
+  font-size: 38px;
+  color: #172554;
+  line-height: 1.3;
+}
+
+.hero p {
+  color: #475569;
+  max-width: 650px;
+  margin: 15px auto;
+}
+
+.search {
+  padding: 14px;
+  width: 90%;
+  max-width: 500px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  font-size: 16px;
+  margin-top: 15px;
+}
+
+.section-title {
+  text-align: center;
+  color: #172554;
+  margin: 45px 10px 10px;
+  font-size: 30px;
+}
+
+.section-description {
+  text-align: center;
+  color: #475569;
+  max-width: 700px;
+  margin: 10px auto 25px;
+  padding: 0 15px;
+}
+
+.tools {
+  max-width: 1100px;
+  margin: 20px auto;
+  padding: 15px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.tool {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  box-shadow: 0 3px 15px #0000000c;
+  text-align: center;
+}
+
+.tool[hidden] {
+  display: none;
+}
+
+.tool h3 {
+  color: #1d4ed8;
+}
+
+.tool p {
+  color: #475569;
+}
+
+.tool a {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-top: 10px;
+}
+
+.tool a:hover {
+  background: #1d4ed8;
+}
+
+.no-results {
+  text-align: center;
+  color: #64748b;
+  padding: 20px;
+}
+
+.content-section {
+  max-width: 1000px;
+  margin: 45px auto;
+  padding: 25px;
+}
+
+.content-section h2 {
+  color: #172554;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+.content-section h3 {
+  color: #1d4ed8;
+  margin-top: 25px;
+}
+
+.content-section p {
+  color: #475569;
+}
+
+.content-box {
+  background: white;
+  padding: 25px;
+  border-radius: 14px;
+  margin: 18px 0;
+  box-shadow: 0 3px 15px #0000000c;
+}
+
+.steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 18px;
+}
+
+.step {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 3px 15px #0000000c;
+}
+
+.step h3 {
+  color: #2563eb;
+}
+
+.faq-item {
+  background: white;
+  padding: 18px;
+  margin: 12px 0;
+  border-radius: 10px;
+  box-shadow: 0 3px 12px #0000000a;
+}
+
+.faq-item h3 {
+  margin: 0 0 8px;
+  color: #1d4ed8;
+  font-size: 18px;
+}
+
+.faq-item p {
+  margin: 0;
+  color: #475569;
+}
+
+footer {
+  background: #172554;
+  color: white;
+  padding: 40px 8% 20px;
+  margin-top: 50px;
+}
+
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+footer h3 {
+  color: #60a5fa;
+}
+
+footer p {
+  color: #cbd5e1;
+  line-height: 1.7;
+}
+
+.footer-links a {
+  display: block;
+  color: #cbd5e1;
+  text-decoration: none;
+  margin: 12px 0;
+}
+
+.footer-links a:hover {
+  color: #60a5fa;
+}
+
+.footer-bottom {
+  text-align: center;
+  border-top: 1px solid #334155;
+  margin-top: 30px;
+  padding-top: 20px;
+}
+
+@media (max-width: 600px) {
+  header {
+    justify-content: center;
+    gap: 15px;
+  }
+
+  nav {
+    text-align: center;
+  }
+
+  nav a {
+    display: inline-block;
+    margin: 5px;
+  }
+
+  .hero h1 {
+    font-size: 28px;
+  }
+
+  .section-title {
+    font-size: 25px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h2>SmartTools Hub</h2>
+
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="#tools">Tools</a>
+    <a href="#how-to-use">How to Use</a>
+    <a href="how-to-resize-an-image.html">Guides</a>
+    <a href="#about">About</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero">
+  <h1>Free Online Tools for Your Everyday Needs</h1>
+
+  <p>
+    Welcome to SmartTools Hub. Explore simple and useful online tools
+    for image resizing, PDF management, QR code creation, text counting
+    and writing tasks.
+  </p>
+
+  <input
+    class="search"
+    id="search"
+    type="text"
+    placeholder="Search your tools..."
+    aria-label="Search online tools"
+    oninput="filterTools()"
+  >
+</section>
+
+<h2 class="section-title" id="tools">Explore Our Free Online Tools</h2>
+
+<p class="section-description">
+  Choose a tool below to complete your task. Each tool has its own
+  dedicated page with instructions and features.
+</p>
+
+<section class="tools">
+
+  <div class="tool">
+    <h3>🖼️ Image Resizer</h3>
+    <p>
+      Change the width and height of your images to suit your needs.
+      Resize pictures for websites, documents and other projects.
+    </p>
+    <a href="image-resizer.html">Use Image Resizer</a>
+  </div>
+
+  <div class="tool">
+    <h3>📄 PDF Merger</h3>
+    <p>
+      Combine multiple PDF documents into one file.
+      Useful for organizing reports, notes and other documents.
+    </p>
+    <a href="pdf-merger.html">Use PDF Merger</a>
+  </div>
+
+  <div class="tool">
+    <h3>🔳 QR Code Generator</h3>
+    <p>
+      Generate QR codes from website links and other supported text.
+      Create a QR code that can be scanned using a mobile device.
+    </p>
+    <a href="qr-generator.html">Create QR Code</a>
+  </div>
+
+  <div class="tool">
+    <h3>✍️ Word Counter</h3>
+    <p>
+      Count words and characters in your text.
+      Helpful for students, writers and anyone preparing documents.
+    </p>
+    <a href="word-counter.html">Count Words</a>
+  </div>
+
+  <div class="tool">
+    <h3>🗣️ Text to Speech</h3>
+    <p>
+      Convert written text into spoken audio using your browser's
+      available speech voices.
+    </p>
+    <a href="text-to-speech.html">Convert Text to Speech</a>
+  </div>
+
+  <div class="tool">
+    <h3>🤖 AI Text Generator</h3>
+    <p>
+      Generate written content with AI by entering a topic and
+      choosing a suitable writing format.
+    </p>
+    <a href="ai-text-generator.html">Generate AI Text</a>
+  </div>
+
+</section>
+
+<p class="no-results" id="noResults" hidden>
+  No matching tools found. Try another search.
+</p>
+
+<section class="content-section" id="how-to-use">
+
+  <h2>How to Use SmartTools Hub</h2>
+
+  <p class="section-description">
+    Getting started with our online tools is simple.
+    Follow these basic steps to find and use a suitable tool.
+  </p>
+
+  <div class="steps">
+
+    <div class="step">
+      <h3>1. Choose a Tool</h3>
+      <p>
+        Browse the available tools and select the one
+        that matches your task.
+      </p>
+    </div>
+
+    <div class="step">
+      <h3>2. Open the Tool</h3>
+      <p>
+        Click the tool button to visit its dedicated page
+        and read the instructions.
+      </p>
+    </div>
+
+    <div class="step">
+      <h3>3. Enter Your Information</h3>
+      <p>
+        Upload a supported file or enter text or other
+        information as required by the tool.
+      </p>
+    </div>
+
+    <div class="step">
+      <h3>4. Complete Your Task</h3>
+      <p>
+        Follow the available options to process your
+        information and download results where supported.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="content-section" id="about">
+
+  <h2>About SmartTools Hub</h2>
+
+  <div class="content-box">
+    <p>
+      SmartTools Hub is an online platform that brings together
+      useful digital tools for everyday tasks. Our goal is to make
+      common online activities easier by providing simple and
+      accessible tools in one place.
+    </p>
+
+    <p>
+      Whether you need to resize an image, combine PDF documents,
+      create a QR code, count words, convert text into speech or
+      generate written content with AI, you can explore our tools
+      from the homepage.
+    </p>
+
+    <p>
+      We aim to provide a straightforward experience with
+      easy-to-understand options and dedicated pages for different
+      tasks. We also welcome feedback and suggestions from visitors
+      to help improve the website.
+    </p>
+
+    <p>
+      Visit our <a href="contact.html">Contact Us</a> page if you
+      have questions, suggestions or feedback.
+    </p>
+  </div>
+
+</section>
+
+<section class="content-section" id="guides">
+  <h2>Helpful Guides</h2>
+  <div class="content-box">
+    <h3>How to Resize an Image Online</h3>
+    <p>Learn about image dimensions, keeping the correct proportions, choosing a suitable size and downloading a resized picture.</p>
+    <p><a href="how-to-resize-an-image.html">Read the image resizing guide</a></p>
+  </div>
+  <div class="content-box">
+    <h3>How to Merge PDF Files Online</h3>
+    <p>Learn how to combine PDF documents, choose the right page order, troubleshoot common problems and check your merged file.</p>
+    <p><a href="how-to-merge-pdf-files.html">Read the PDF merging guide</a></p>
+  </div>
+  <div class="content-box">
+    <h3>How to Create a QR Code Online</h3>
+    <p>Learn how QR codes work, create one for a website or text, test it with a phone and download the image.</p>
+    <p><a href="how-to-create-a-qr-code.html">Read the QR code guide</a></p>
+  </div>
+  <div class="content-box">
+    <h3>How to Count Words and Characters</h3>
+    <p>Understand word and character counts, check text limits and use the Word Counter for essays, posts and documents.</p>
+    <p><a href="how-to-count-words-and-characters.html">Read the Word Counter guide</a></p>
+  </div>
+  <div class="content-box">
+    <h3>How to Convert Text to Speech</h3>
+    <p>Learn how browser speech voices work, choose a suitable voice and speed, and troubleshoot common playback issues.</p>
+    <p><a href="how-to-use-text-to-speech.html">Read the Text to Speech guide</a></p>
+  </div>
+  <div class="content-box">
+    <h3>How to Use an AI Text Generator Responsibly</h3>
+    <p>Write clearer prompts, review generated drafts, check facts and protect private information when using AI writing tools.</p>
+    <p><a href="how-to-use-ai-text-generator.html">Read the AI Text Generator guide</a></p>
+  </div>
+</section>
+
+<section class="content-section" id="faq">
+
+  <h2>Frequently Asked Questions</h2>
+
+  <div class="faq-item">
+    <h3>1. What is SmartTools Hub?</h3>
+    <p>
+      SmartTools Hub is an online platform that provides
+      different tools for image editing, PDF management,
+      text processing and AI writing tasks.
+    </p>
+  </div>
+
+  <div class="faq-item">
+    <h3>2. Are the tools free to use?</h3>
+    <p>
+      The tools are currently offered for free.
+      Some tools may depend on browser features or external services.
+    </p>
+  </div>
+
+  <div class="faq-item">
+    <h3>3. Do I need to install software?</h3>
+    <p>
+      No separate software installation is required to access
+      the tools. You can open their pages through a web browser.
+    </p>
+  </div>
+
+  <div class="faq-item">
+    <h3>4. How can I resize an image?</h3>
+    <p>
+      Open the Image Resizer tool, upload your image,
+      enter the required dimensions and follow the available
+      options to download the resized image.
+    </p>
+  </div>
+
+  <div class="faq-item">
+    <h3>5. Can I combine multiple PDF files?</h3>
+    <p>
+      Yes. Open the PDF Merger tool, select the PDF files
+      you want to combine and use the merge option.
+    </p>
+  </div>
+
+  <div class="faq-item">
+    <h3>6. How can I contact SmartTools Hub?</h3>
+    <p>
+      You can visit our Contact Us page to send questions,
+      suggestions or feedback.
+    </p>
+  </div>
+
+</section>
+
+</main>
+
+<footer>
+
+  <div class="footer-container">
+
+    <div>
+      <h3>SmartTools Hub</h3>
+      <p>
+        Free online tools for everyday digital tasks.
+        Explore simple tools for images, PDFs, QR codes,
+        text processing and AI writing.
+      </p>
+    </div>
+
+    <div class="footer-links">
+      <h3>Quick Links</h3>
+      <a href="index.html">Home</a>
+      <a href="#tools">Our Tools</a>
+      <a href="about.html">About Us</a>
+      <a href="contact.html">Contact Us</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+      <a href="terms.html">Terms & Conditions</a>
+      <a href="disclaimer.html">Disclaimer</a>
+      <a href="how-to-resize-an-image.html">Helpful Guides</a>
+    </div>
+
+    <div class="footer-links">
+      <h3>Our Tools</h3>
+      <a href="image-resizer.html">Image Resizer</a>
+      <a href="pdf-merger.html">PDF Merger</a>
+      <a href="qr-generator.html">QR Generator</a>
+      <a href="word-counter.html">Word Counter</a>
+      <a href="text-to-speech.html">Text to Speech</a>
+      <a href="ai-text-generator.html">AI Text Generator</a>
+    </div>
+
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2026 SmartTools Hub. All Rights Reserved.</p>
+  </div>
+
+</footer>
+
+<script>
+function filterTools() {
+
+  let q = document.getElementById("search").value.toLowerCase();
+
+  let tools = document.querySelectorAll(".tool");
+  let visibleCount = 0;
+
+  tools.forEach(function(tool) {
+
+    let toolName = tool.innerText.toLowerCase();
+
+    if (toolName.includes(q)) {
+      tool.hidden = false;
+      visibleCount++;
+    } else {
+      tool.hidden = true;
+    }
+
+  });
+
+  document.getElementById("noResults").hidden = visibleCount !== 0;
+
+}
+</script>
+
+</body>
+</html>
