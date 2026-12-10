@@ -1,0 +1,419 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Free Text to Speech Converter Online - SmartTools Hub</title>
+<meta name="description" content="Convert text into speech for free with SmartTools Hub. Choose a voice, adjust speaking speed and pitch, and listen to your text online.">
+<meta name="keywords" content="free text to speech, online text to speech converter, text reader, voice generator, speech tool">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://seeratellahi122-coder.github.io/text-to-speech.html">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+header {
+    background: #172554;
+    color: white;
+    padding: 25px 15px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 8px;
+}
+
+header p {
+    margin: 0;
+}
+
+.container {
+    max-width: 800px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.tool-box, .info-box {
+    background: white;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+.tool-box {
+    text-align: center;
+}
+
+textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 18px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    min-height: 150px;
+    resize: vertical;
+}
+
+textarea:focus, select:focus {
+    outline: 2px solid #93c5fd;
+    border-color: #2563eb;
+}
+
+label {
+    display: block;
+    text-align: left;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+input[type="range"] {
+    width: 100%;
+    margin: 12px 0 18px;
+    cursor: pointer;
+}
+
+.control-value {
+    color: #2563eb;
+    font-weight: bold;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 7px 4px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+.home {
+    display: inline-block;
+    margin-top: 20px;
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.home:hover {
+    text-decoration: underline;
+}
+
+#message {
+    color: #333;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.info-box h2 {
+    color: #172554;
+    margin-top: 0;
+}
+
+.info-box h3 {
+    color: #1e40af;
+}
+
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        margin: 15px auto;
+        padding: 12px;
+    }
+
+    .tool-box, .info-box {
+        padding: 18px;
+    }
+
+    button {
+        width: 100%;
+        margin: 6px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Free Text to Speech Converter</h1>
+    <p>Convert your text into voice online for free</p>
+</header>
+
+<main class="container">
+
+<section class="tool-box">
+    <h2>Text to Speech Tool</h2>
+    <p>Enter your text, select a voice and listen to it.</p>
+
+    <textarea id="text" maxlength="10000" placeholder="Write or paste your text here..."></textarea>
+
+    <label for="voice">Select Voice</label>
+    <select id="voice">
+        <option value="">Default Voice</option>
+    </select>
+
+    <label for="speed">Speaking Speed: <span class="control-value" id="speedValue">1</span></label>
+    <input type="range" id="speed" min="0.5" max="2" step="0.1" value="1">
+
+    <label for="pitch">Pitch: <span class="control-value" id="pitchValue">1</span></label>
+    <input type="range" id="pitch" min="0" max="2" step="0.1" value="1">
+
+    <div>
+        <button onclick="speakText()">▶ Speak</button>
+        <button onclick="pauseText()">⏸ Pause</button>
+        <button onclick="resumeText()">▶ Resume</button>
+        <button onclick="stopText()">⏹ Stop</button>
+        <button onclick="clearText()">Clear</button>
+    </div>
+
+    <p id="message" role="status" aria-live="polite"></p>
+
+    <a class="home" href="index.html">← Back to Home</a>
+</section>
+
+<section class="info-box">
+    <h2>About Text to Speech</h2>
+    <p>
+        SmartTools Hub provides a free online Text to Speech tool
+        that converts written text into spoken words using your
+        browser's speech feature.
+    </p>
+    <p>
+        You can choose an available voice, adjust speaking speed
+        and pitch, and listen to your written content. This tool
+        can be useful for reading articles, studying, learning
+        languages and listening to written information.
+    </p>
+</section>
+
+<section class="info-box">
+    <h2>How to Use Text to Speech</h2>
+    <ol>
+        <li>Enter or paste your text in the text box.</li>
+        <li>Select an available voice from the voice list.</li>
+        <li>Adjust speaking speed and pitch if needed.</li>
+        <li>Click Speak to listen to your text.</li>
+        <li>Use Pause, Resume or Stop to control playback.</li>
+        <li>Click Clear to remove your text.</li>
+    </ol>
+</section>
+
+<section class="info-box">
+    <h2>Frequently Asked Questions</h2>
+
+    <h3>1. Is this Text to Speech tool free?</h3>
+    <p>Yes, you can use this tool for free in your browser.</p>
+
+    <h3>2. Can I change the speaking voice?</h3>
+    <p>Yes, you can select from the voices available on your device and browser.</p>
+
+    <h3>3. Can I change the speaking speed?</h3>
+    <p>Yes, you can adjust the speaking speed using the speed control.</p>
+
+    <h3>4. Does this tool support different languages?</h3>
+    <p>It can use different languages when compatible voices are available in your browser or device.</p>
+
+    <h3>5. Do I need to install software?</h3>
+    <p>No, this tool works directly in supported web browsers.</p>
+
+    <h3>6. Why is no voice available?</h3>
+    <p>Available voices depend on your browser and device. Check your device's speech settings if voices are missing.</p>
+</section>
+
+
+<section class="related-tools">
+<h2>Explore More Free Online Tools</h2>
+<p>SmartTools Hub offers other free browser-based tools for everyday tasks. Choose another tool below:</p>
+<ul>
+<li><a href="image-resizer.html">Image Resizer</a> — Resize images to your required dimensions and download the result.</li>
+<li><a href="pdf-merger.html">PDF Merger</a> — Combine multiple PDF documents into one downloadable file.</li>
+<li><a href="qr-generator.html">QR Code Generator</a> — Create QR codes from text or website links.</li>
+<li><a href="word-counter.html">Word Counter</a> — Count words and characters in your text instantly.</li>
+<li><a href="ai-text-generator.html">AI Text Generator</a> — Draft paragraphs, essays, stories, emails and social posts with AI.</li>
+</ul>
+</section>
+</main>
+
+<footer>
+    <p>© 2026 SmartTools Hub. All Rights Reserved.</p>
+
+    <p><strong>Explore Other Free Tools:</strong></p>
+    <p>
+      <a href="image-resizer.html">Image Resizer</a> |
+      <a href="pdf-merger.html">PDF Merger</a> |
+      <a href="qr-generator.html">QR Code Generator</a> |
+      <a href="word-counter.html">Word Counter</a> |
+      <a href="text-to-speech.html">Text to Speech</a> |
+      <a href="ai-text-generator.html">AI Text Generator</a>
+    </p>
+    <p><a href="about.html">About Us</a> | <a href="contact.html">Contact Us</a> | <a href="privacy-policy.html">Privacy Policy</a> | <a href="terms.html">Terms &amp; Conditions</a> | <a href="disclaimer.html">Disclaimer</a></p>
+</footer>
+
+<script>
+const textInput = document.getElementById("text");
+const voiceSelect = document.getElementById("voice");
+const message = document.getElementById("message");
+const speedInput = document.getElementById("speed");
+const pitchInput = document.getElementById("pitch");
+
+let availableVoices = [];
+
+function loadVoices() {
+    if (!("speechSynthesis" in window)) return;
+
+    const selectedVoiceURI = voiceSelect.value;
+    availableVoices = speechSynthesis.getVoices();
+
+    voiceSelect.innerHTML = '<option value="">Default Voice</option>';
+
+    availableVoices.forEach(function(voice) {
+        const option = document.createElement("option");
+        option.value = voice.voiceURI;
+        option.textContent = voice.name + " (" + voice.lang + ")";
+        voiceSelect.appendChild(option);
+    });
+
+    const voiceExists = availableVoices.some(function(voice) {
+        return voice.voiceURI === selectedVoiceURI;
+    });
+
+    if (voiceExists) {
+        voiceSelect.value = selectedVoiceURI;
+    }
+}
+
+if ("speechSynthesis" in window) {
+    loadVoices();
+    speechSynthesis.onvoiceschanged = loadVoices;
+} else {
+    message.textContent = "Your browser does not support Text to Speech.";
+}
+
+speedInput.addEventListener("input", function() {
+    document.getElementById("speedValue").textContent = speedInput.value;
+});
+
+pitchInput.addEventListener("input", function() {
+    document.getElementById("pitchValue").textContent = pitchInput.value;
+});
+
+function speakText() {
+    const text = textInput.value.trim();
+
+    if (!text) {
+        message.textContent = "Please enter some text first.";
+        return;
+    }
+
+    if (!("speechSynthesis" in window)) {
+        message.textContent = "Text to Speech is not supported in this browser.";
+        return;
+    }
+
+    speechSynthesis.cancel();
+
+    const speech = new SpeechSynthesisUtterance(text);
+    const selectedVoice = voiceSelect.value;
+
+    if (selectedVoice) {
+        const voice = availableVoices.find(function(item) {
+            return item.voiceURI === selectedVoice;
+        });
+
+        if (voice) {
+            speech.voice = voice;
+        }
+    }
+
+    speech.rate = Number(speedInput.value);
+    speech.pitch = Number(pitchInput.value);
+
+    speech.onstart = function() {
+        message.textContent = "Speaking...";
+    };
+
+    speech.onend = function() {
+        message.textContent = "Finished speaking!";
+    };
+
+    speech.onerror = function(event) {
+        if (event.error !== "canceled" && event.error !== "interrupted") {
+            message.textContent = "Could not play the voice. Please try again.";
+        }
+    };
+
+    speechSynthesis.speak(speech);
+}
+
+function pauseText() {
+    if (!("speechSynthesis" in window)) return;
+
+    if (speechSynthesis.speaking && !speechSynthesis.paused) {
+        speechSynthesis.pause();
+        message.textContent = "Speech paused.";
+    } else {
+        message.textContent = "No active speech to pause.";
+    }
+}
+
+function resumeText() {
+    if (!("speechSynthesis" in window)) return;
+
+    if (speechSynthesis.paused) {
+        speechSynthesis.resume();
+        message.textContent = "Speech resumed.";
+    } else {
+        message.textContent = "No paused speech to resume.";
+    }
+}
+
+function stopText() {
+    if (!("speechSynthesis" in window)) return;
+
+    speechSynthesis.cancel();
+    message.textContent = "Speech stopped.";
+}
+
+function clearText() {
+    if ("speechSynthesis" in window) {
+        speechSynthesis.cancel();
+    }
+
+    textInput.value = "";
+    message.textContent = "";
+    textInput.focus();
+}
+</script>
+
+</body>
+</html>
