@@ -1,0 +1,373 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Free AI Text Generator Online - SmartTools Hub</title>
+<meta name="description" content="Generate original paragraphs, essays, stories, emails and social media posts with our free AI Text Generator. Create text online in seconds.">
+<meta name="keywords" content="free AI text generator, AI paragraph generator, essay generator, story generator, email generator, social media text generator">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://seeratellahi122-coder.github.io/ai-text-generator.html">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f7fb;
+    color: #222;
+    line-height: 1.6;
+}
+
+header {
+    background: #172554;
+    color: white;
+    padding: 25px 15px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0 0 8px;
+}
+
+header p {
+    margin: 0;
+}
+
+.container {
+    max-width: 850px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+.tool-box, .info-box {
+    background: white;
+    padding: 25px;
+    margin-bottom: 22px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+}
+
+.tool-box {
+    text-align: center;
+}
+
+textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin: 8px 0 18px;
+    border: 1px solid #ccc;
+    border-radius: 7px;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+textarea {
+    min-height: 130px;
+    resize: vertical;
+}
+
+textarea:focus, select:focus {
+    outline: 2px solid #93c5fd;
+    border-color: #2563eb;
+}
+
+label {
+    display: block;
+    text-align: left;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+button {
+    padding: 12px 20px;
+    margin: 7px 4px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+button:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}
+
+#result {
+    background: #f8fafc;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    padding: 18px;
+    min-height: 130px;
+    text-align: left;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+}
+
+#message {
+    color: #333;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.home {
+    display: inline-block;
+    margin-top: 20px;
+    color: #2563eb;
+    text-decoration: none;
+}
+
+.home:hover {
+    text-decoration: underline;
+}
+
+.info-box h2 {
+    color: #172554;
+    margin-top: 0;
+}
+
+.info-box h3 {
+    color: #1e40af;
+}
+
+footer {
+    background: #172554;
+    color: white;
+    text-align: center;
+    padding: 18px;
+    margin-top: 30px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        margin: 15px auto;
+        padding: 12px;
+    }
+
+    .tool-box, .info-box {
+        padding: 18px;
+    }
+
+    button {
+        width: 100%;
+        margin: 6px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>Free AI Text Generator</h1>
+    <p>Create paragraphs, essays, stories and more with AI</p>
+</header>
+
+<main class="container">
+
+<section class="tool-box">
+    <h2>Create Your Text</h2>
+    <p>Enter your topic, choose a text type and let AI generate original content.</p>
+
+    <label for="topic">Enter Your Topic</label>
+    <textarea id="topic" maxlength="2000" placeholder="Example: Write about technology, education or business..."></textarea>
+
+    <label for="type">Select Text Type</label>
+    <select id="type">
+        <option value="paragraph">Paragraph</option>
+        <option value="essay">Essay</option>
+        <option value="story">Story</option>
+        <option value="email">Email</option>
+        <option value="social">Social Media Post</option>
+        <option value="description">Description</option>
+    </select>
+
+    <button id="generateBtn" onclick="generateText()">Generate Text</button>
+    <button onclick="copyText()">Copy Text</button>
+    <button onclick="clearText()">Clear</button>
+
+    <h3>Generated Text</h3>
+    <div id="result" role="region" aria-live="polite">Your generated text will appear here.</div>
+
+    <p id="message" role="status" aria-live="polite"></p>
+
+    <a class="home" href="index.html">← Back to Home</a>
+</section>
+
+<section class="info-box">
+    <h2>About AI Text Generator</h2>
+    <p>
+        SmartTools Hub offers a free AI Text Generator that helps
+        users create written content on different topics. Enter a
+        topic and choose the type of text you want to generate.
+    </p>
+    <p>
+        You can generate paragraphs, essays, stories, emails,
+        social media posts and descriptions. The tool uses AI to
+        create content based on your topic.
+    </p>
+</section>
+
+<section class="info-box">
+    <h2>How to Use AI Text Generator</h2>
+    <ol>
+        <li>Enter your topic in the text box.</li>
+        <li>Select the type of content you want.</li>
+        <li>Click the Generate Text button.</li>
+        <li>Wait while AI creates your content.</li>
+        <li>Click Copy Text to copy the generated result.</li>
+        <li>Use Clear to start again with a new topic.</li>
+    </ol>
+</section>
+
+<section class="info-box">
+    <h2>Frequently Asked Questions</h2>
+
+    <h3>1. Is this AI Text Generator free?</h3>
+    <p>Yes, you can use this tool for free on SmartTools Hub.</p>
+
+    <h3>2. What types of text can I generate?</h3>
+    <p>You can generate paragraphs, essays, stories, emails, social media posts and descriptions.</p>
+
+    <h3>3. Does this tool use real AI?</h3>
+    <p>Yes, this tool uses an AI service to generate text based on your topic.</p>
+
+    <h3>4. Can I copy the generated text?</h3>
+    <p>Yes, click the Copy Text button to copy your generated content.</p>
+
+    <h3>5. Can I generate text on any topic?</h3>
+    <p>You can enter different topics and generate content according to your needs. Results may vary.</p>
+
+    <h3>6. Should I check AI-generated content?</h3>
+    <p>Yes, always review and edit generated content before using or publishing it.</p>
+</section>
+
+
+<section class="related-tools">
+<h2>Explore More Free Online Tools</h2>
+<p>SmartTools Hub offers other free browser-based tools for everyday tasks. Choose another tool below:</p>
+<ul>
+<li><a href="image-resizer.html">Image Resizer</a> — Resize images to your required dimensions and download the result.</li>
+<li><a href="pdf-merger.html">PDF Merger</a> — Combine multiple PDF documents into one downloadable file.</li>
+<li><a href="qr-generator.html">QR Code Generator</a> — Create QR codes from text or website links.</li>
+<li><a href="word-counter.html">Word Counter</a> — Count words and characters in your text instantly.</li>
+<li><a href="text-to-speech.html">Text to Speech</a> — Listen to written text using available browser voices.</li>
+</ul>
+</section>
+</main>
+
+<footer>
+    <p>© 2026 SmartTools Hub. All Rights Reserved.</p>
+
+    <p><strong>Explore Other Free Tools:</strong></p>
+    <p>
+      <a href="image-resizer.html">Image Resizer</a> |
+      <a href="pdf-merger.html">PDF Merger</a> |
+      <a href="qr-generator.html">QR Code Generator</a> |
+      <a href="word-counter.html">Word Counter</a> |
+      <a href="text-to-speech.html">Text to Speech</a> |
+      <a href="ai-text-generator.html">AI Text Generator</a>
+    </p>
+    <p><a href="about.html">About Us</a> | <a href="contact.html">Contact Us</a> | <a href="privacy-policy.html">Privacy Policy</a> | <a href="terms.html">Terms &amp; Conditions</a> | <a href="disclaimer.html">Disclaimer</a></p>
+</footer>
+
+<script>
+const topicInput = document.getElementById("topic");
+const typeSelect = document.getElementById("type");
+const result = document.getElementById("result");
+const message = document.getElementById("message");
+const generateBtn = document.getElementById("generateBtn");
+
+const placeholderText = "Your generated text will appear here.";
+
+async function generateText() {
+    const topic = topicInput.value.trim();
+    const type = typeSelect.value;
+
+    if (!topic) {
+        message.textContent = "Please enter a topic first.";
+        topicInput.focus();
+        return;
+    }
+
+    generateBtn.disabled = true;
+    generateBtn.textContent = "Generating...";
+    result.textContent = "";
+    message.textContent = "AI is generating your text... Please wait.";
+
+    try {
+        const response = await fetch(
+            "https://smarttools-ai.seeratellahi122.workers.dev/",
+            {
+                method: "POST",
+                headers: {
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify({
+                    topic: `Write a detailed and original ${type} about: ${topic}`
+                })
+            }
+        );
+
+        const data = await response.json();
+
+        if (!response.ok) {
+            throw new Error(data.error || "AI generation failed. Please try again.");
+        }
+
+        if (!data.result || typeof data.result !== "string") {
+            throw new Error("AI returned an empty result. Please try again.");
+        }
+
+        result.textContent = data.result;
+        message.textContent = "AI text generated successfully!";
+
+    } catch (error) {
+        result.textContent = "Sorry, text could not be generated.";
+        message.textContent = error.message || "Something went wrong. Please try again.";
+
+    } finally {
+        generateBtn.disabled = false;
+        generateBtn.textContent = "Generate Text";
+    }
+}
+
+async function copyText() {
+    const text = result.textContent.trim();
+
+    if (!text || text === placeholderText ||
+        text === "Sorry, text could not be generated.") {
+        message.textContent = "Please generate text first.";
+        return;
+    }
+
+    try {
+        await navigator.clipboard.writeText(text);
+        message.textContent = "Text copied successfully!";
+    } catch (error) {
+        message.textContent = "Copy failed. Please copy the text manually.";
+    }
+}
+
+function clearText() {
+    topicInput.value = "";
+    result.textContent = placeholderText;
+    message.textContent = "";
+    typeSelect.value = "paragraph";
+    topicInput.focus();
+}
+</script>
+
+</body>
+</html>
