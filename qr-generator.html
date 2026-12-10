@@ -1,0 +1,360 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Free QR Code Generator Online - SmartTools Hub</title>
+    <meta name="description" content="Create free QR codes online for text, website links and other information. Generate and download your QR code as a PNG image using SmartTools Hub.">
+    <meta name="keywords" content="free QR code generator, online QR maker, create QR code, QR code download, SmartTools Hub">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://seeratellahi122-coder.github.io/qr-generator.html">
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js" defer></script>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f7fb;
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            padding: 25px 15px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0 0 8px;
+        }
+
+        header p {
+            margin: 0;
+        }
+
+        .container {
+            max-width: 750px;
+            margin: 35px auto;
+            padding: 25px;
+        }
+
+        .tool-box, .info-box {
+            background: white;
+            padding: 25px;
+            margin-bottom: 22px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.06);
+        }
+
+        .tool-box {
+            text-align: center;
+        }
+
+        textarea {
+            width: 100%;
+            min-height: 110px;
+            padding: 12px;
+            border: 1px solid #ccc;
+            border-radius: 7px;
+            font-size: 16px;
+            resize: vertical;
+            font-family: Arial, sans-serif;
+        }
+
+        textarea:focus {
+            outline: 2px solid #93c5fd;
+            border-color: #2563eb;
+        }
+
+        button {
+            margin: 10px 5px;
+            padding: 12px 20px;
+            border: none;
+            border-radius: 7px;
+            background: #2563eb;
+            color: white;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        button:disabled {
+            background: #999;
+            cursor: not-allowed;
+        }
+
+        #qrcode {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 25px auto;
+            min-height: 20px;
+            overflow: hidden;
+        }
+
+        #qrcode img, #qrcode canvas {
+            max-width: 100%;
+            height: auto;
+        }
+
+        #message {
+            color: #333;
+            font-weight: bold;
+            overflow-wrap: anywhere;
+        }
+
+        .home {
+            display: inline-block;
+            margin-top: 15px;
+            color: #2563eb;
+            text-decoration: none;
+        }
+
+        .home:hover {
+            text-decoration: underline;
+        }
+
+        .info-box h2 {
+            color: #172554;
+            margin-top: 0;
+        }
+
+        .info-box h3 {
+            color: #1e40af;
+        }
+
+        .info-box li {
+            margin-bottom: 8px;
+        }
+
+        footer {
+            background: #172554;
+            color: white;
+            text-align: center;
+            padding: 18px;
+            margin-top: 30px;
+        }
+
+        footer a {
+            color: #bfdbfe;
+        }
+
+        footer a:hover {
+            color: #ffffff;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                margin: 15px auto;
+                padding: 12px;
+            }
+
+            .tool-box, .info-box {
+                padding: 18px;
+            }
+
+            button {
+                width: 100%;
+                margin: 7px 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Free QR Code Generator</h1>
+    <p>Create and download QR codes online for free</p>
+</header>
+
+<main class="container">
+
+    <section class="tool-box">
+        <h2>Create Your QR Code</h2>
+        <p>Enter text or a website URL below to generate your QR code.</p>
+
+        <textarea id="qrText" maxlength="2000" placeholder="Enter text or paste website link here..."></textarea>
+
+        <div>
+            <button id="generateBtn" onclick="generateQR()">Generate QR Code</button>
+            <button id="downloadBtn" onclick="downloadQR()" disabled>Download QR Code</button>
+            <button onclick="clearQR()">Clear</button>
+        </div>
+
+        <div id="qrcode"></div>
+        <p id="message" role="status" aria-live="polite"></p>
+
+        <a class="home" href="index.html">← Back to Home</a>
+    </section>
+
+    <section class="info-box">
+        <h2>About QR Code Generator</h2>
+        <p>
+            SmartTools Hub provides a free online QR Code Generator that
+            helps you convert text and website links into QR codes.
+            You can scan the generated QR code using a smartphone camera
+            or a QR scanner.
+        </p>
+        <p>
+            Generate your QR code and download it as a PNG image.
+            You can use it for sharing website links, text and other
+            useful information.
+        </p>
+    </section>
+
+    <section class="info-box">
+        <h2>How to Use QR Code Generator</h2>
+        <ol>
+            <li>Enter your text or website URL in the text box.</li>
+            <li>Click the Generate QR Code button.</li>
+            <li>Your QR code will appear below.</li>
+            <li>Click Download QR Code to save it as a PNG image.</li>
+            <li>Scan the downloaded QR code with your phone to test it.</li>
+        </ol>
+    </section>
+
+    <section class="info-box">
+        <h2>Frequently Asked Questions</h2>
+
+        <h3>1. Is this QR Code Generator free?</h3>
+        <p>Yes, you can generate and download QR codes for free.</p>
+
+        <h3>2. What can I convert into a QR code?</h3>
+        <p>You can convert text and website URLs into QR codes.</p>
+
+        <h3>3. Can I download my QR code?</h3>
+        <p>Yes, you can download your generated QR code as a PNG image.</p>
+
+        <h3>4. Do I need to install software?</h3>
+        <p>No, you can use this tool directly in your web browser.</p>
+
+        <h3>5. Can I scan the generated QR code?</h3>
+        <p>Yes, you can scan it using a smartphone camera or QR scanner.</p>
+    </section>
+
+
+<section class="related-tools">
+<h2>Explore More Free Online Tools</h2>
+<p>SmartTools Hub offers other free browser-based tools for everyday tasks. Choose another tool below:</p>
+<ul>
+<li><a href="image-resizer.html">Image Resizer</a> — Resize images to your required dimensions and download the result.</li>
+<li><a href="pdf-merger.html">PDF Merger</a> — Combine multiple PDF documents into one downloadable file.</li>
+<li><a href="word-counter.html">Word Counter</a> — Count words and characters in your text instantly.</li>
+<li><a href="text-to-speech.html">Text to Speech</a> — Listen to written text using available browser voices.</li>
+<li><a href="ai-text-generator.html">AI Text Generator</a> — Draft paragraphs, essays, stories, emails and social posts with AI.</li>
+</ul>
+</section>
+</main>
+
+<footer>
+    <p>© 2026 SmartTools Hub. All Rights Reserved.</p>
+
+    <p><strong>Explore Other Free Tools:</strong></p>
+    <p>
+      <a href="image-resizer.html">Image Resizer</a> |
+      <a href="pdf-merger.html">PDF Merger</a> |
+      <a href="qr-generator.html">QR Code Generator</a> |
+      <a href="word-counter.html">Word Counter</a> |
+      <a href="text-to-speech.html">Text to Speech</a> |
+      <a href="ai-text-generator.html">AI Text Generator</a>
+    </p>
+    <p><a href="about.html">About Us</a> | <a href="contact.html">Contact Us</a> | <a href="privacy-policy.html">Privacy Policy</a> | <a href="terms.html">Terms &amp; Conditions</a> | <a href="disclaimer.html">Disclaimer</a></p>
+</footer>
+
+<script>
+    let qr = null;
+
+    function generateQR() {
+        const text = document.getElementById("qrText").value.trim();
+        const qrBox = document.getElementById("qrcode");
+        const message = document.getElementById("message");
+        const downloadBtn = document.getElementById("downloadBtn");
+
+        qrBox.innerHTML = "";
+        downloadBtn.disabled = true;
+        qr = null;
+
+        if (!text) {
+            message.textContent = "Please enter text or a website link first.";
+            return;
+        }
+
+        if (typeof QRCode === "undefined") {
+            message.textContent = "QR library could not load. Please check your internet and refresh the page.";
+            return;
+        }
+
+        try {
+            qr = new QRCode(qrBox, {
+                text: text,
+                width: 220,
+                height: 220,
+                correctLevel: QRCode.CorrectLevel.H
+            });
+
+            downloadBtn.disabled = false;
+            message.textContent = "Your QR Code is ready!";
+        } catch (error) {
+            qrBox.innerHTML = "";
+            qr = null;
+            message.textContent = "Unable to generate QR code. Please try different text.";
+        }
+    }
+
+    function downloadQR() {
+        const qrBox = document.getElementById("qrcode");
+        const canvas = qrBox.querySelector("canvas");
+        const img = qrBox.querySelector("img");
+        const message = document.getElementById("message");
+
+        if (!canvas && !img) {
+            message.textContent = "Please generate a QR code first.";
+            return;
+        }
+
+        try {
+            const link = document.createElement("a");
+            link.download = "my-qr-code.png";
+
+            if (canvas) {
+                link.href = canvas.toDataURL("image/png");
+                link.click();
+            } else if (img.complete && img.naturalWidth > 0) {
+                link.href = img.src;
+                link.click();
+            } else {
+                img.onload = function() {
+                    link.href = img.src;
+                    link.click();
+                };
+                message.textContent = "Preparing your QR code...";
+            }
+        } catch (error) {
+            message.textContent = "Download failed. Please generate the QR code again.";
+        }
+    }
+
+    function clearQR() {
+        document.getElementById("qrText").value = "";
+        document.getElementById("qrcode").innerHTML = "";
+        document.getElementById("message").textContent = "";
+        document.getElementById("downloadBtn").disabled = true;
+        qr = null;
+    }
+</script>
+
+</body>
+</html>
